@@ -9,16 +9,16 @@
   },
   "dependencies": {
     "@elysiajs/bearer": "^1.4.4",
-    "@elysiajs/cors": "^1.4.2",
+    "@elysiajs/cors": "^1.4.3",
     "@elysiajs/jwt": "^1.4.2",
-    "@elysiajs/openapi": "^1.4.16",
+    "@elysiajs/openapi": "^1.4.17",
     "@elysiajs/swagger": "^1.3.1",
-    "elysia": "^1.4.30",
-    "mongoose": "^9.11.2",
+    "elysia": "^1.4.31",
+    "mongoose": "^9.12.0",
     "nanoid": "^6.0.2"
   },
   "devDependencies": {
-    "bun-types": "^1.4.3",
+    "bun-types": "^1.4.4",
     "typescript": "^7.0.2"
   }
 }
